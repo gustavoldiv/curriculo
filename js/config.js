@@ -1,4 +1,3 @@
-/* Conteúdo atualizado conforme currículo, planilha e prints do profissional. */
 window.PORTFOLIO_CONFIG = {
   "person": {
     "name": "Gustavo Lucas Sousa",
@@ -6,8 +5,8 @@ window.PORTFOLIO_CONFIG = {
     "initials": "GL",
     "title": "Analista de Sistemas Sênior",
     "specialties": "Sistemas corporativos · Análise de negócios · Integrações",
-    "headline": "Inteligência para conectar. Tecnologia para transformar.",
-    "introduction": "Conexão entre áreas, sistemas e pessoas para transformar necessidades do negócio em soluções que apoiam a operação e a evolução dos processos.",
+    "headline": "Análise de negócios, integrações e governança de TI",
+    "introduction": "Conecto necessidades do negócio a sistemas corporativos, processos mais eficientes e equipes com maior autonomia e governança.",
     "location": "Divinópolis, MG",
     "email": "gustavoldiv@gmail.com",
     "whatsapp": "",
@@ -22,26 +21,12 @@ window.PORTFOLIO_CONFIG = {
       "Perfil com resolução de problemas, inteligência emocional e pensamento analítico e crítico. Comunicação orientada à transferência de conhecimento, liderança colaborativa e adaptabilidade para lidar com mudanças e aprender com os resultados. Atuação técnica alinhada às prioridades da liderança, com respeito às diferentes opiniões e incentivo à autonomia da equipe."
     ],
     "facts": [
-      {
-        "value": "18 anos",
-        "label": "Trajetória em tecnologia"
-      },
-      {
-        "value": "7 anos",
-        "label": "Tecnologia no setor de saúde"
-      },
-      {
-        "value": "TI + Negócio",
-        "label": "Conexão entre áreas"
-      }
+      "18 anos em tecnologia, desde 2008",
+      "Desde 2019 na saúde suplementar",
+      "TI + Governança + Negócio"
     ],
     "contactLabel": "Enviar mensagem para Gustavo",
     "positioning": "Interface entre TI e negócio"
-  },
-  "theme": {
-    "accent": "#175ee8",
-    "accentDark": "#092656",
-    "accentSoft": "#eaf2ff"
   },
   "experience": [
     {
@@ -62,7 +47,6 @@ window.PORTFOLIO_CONFIG = {
         "Acompanhamento técnico-funcional de demandas, prioridades, prazos e planos de ação, conforme direcionamento da liderança.",
         "Acompanhamento do fornecedor, coordenação técnica e planejamento do acompanhamento de indicadores na 1ª iniciativa de automação: integração de notas fiscais de serviços, em desenvolvimento."
       ],
-      "previous": false,
       "brand": "unimed"
     },
     {
@@ -77,7 +61,6 @@ window.PORTFOLIO_CONFIG = {
         "Análise e testes de integrações e webservices SOAP/XML, com Postman para validação da comunicação entre sistemas.",
         "Gestão de acessos e perfis, treinamento de usuários e suporte à adoção de novas funcionalidades e sistemas."
       ],
-      "previous": false,
       "brand": "unimed"
     },
     {
@@ -90,7 +73,6 @@ window.PORTFOLIO_CONFIG = {
         "Orientação do desenvolvimento técnico e profissional dos alunos.",
         "Apoio a projetos práticos, eventos e atividades educacionais."
       ],
-      "previous": false,
       "brand": "senac"
     },
     {
@@ -101,7 +83,6 @@ window.PORTFOLIO_CONFIG = {
       "activities": [
         "Atuação em suporte a sistemas ERP."
       ],
-      "previous": true,
       "brand": ""
     },
     {
@@ -112,7 +93,6 @@ window.PORTFOLIO_CONFIG = {
       "activities": [
         "Atividades técnicas em redes e instalação."
       ],
-      "previous": true,
       "brand": ""
     },
     {
@@ -123,7 +103,6 @@ window.PORTFOLIO_CONFIG = {
       "activities": [
         "Suporte aos sistemas contábeis e ERP da Mastermaq."
       ],
-      "previous": true,
       "brand": ""
     }
   ],
@@ -159,403 +138,6 @@ window.PORTFOLIO_CONFIG = {
       "period": "2013"
     }
   ],
-  "skills": [
-    {
-      "type": "hard",
-      "icon": "flow",
-      "title": "Análise de negócios e requisitos",
-      "description": "Tradução das necessidades das áreas em requisitos, regras e documentação funcional.",
-      "tags": [
-        "Requisitos",
-        "Análise funcional",
-        "BPMN"
-      ],
-      "application": "Aplicação em especificações, análise de funcionalidades e alinhamento de soluções entre negócio, TI e fornecedores."
-    },
-    {
-      "type": "hard",
-      "icon": "grid",
-      "title": "Sistemas corporativos e sustentação",
-      "description": "Parametrização, investigação de falhas e apoio à continuidade dos sistemas.",
-      "tags": [
-        "SGU Nexdom",
-        "MK-Saúde",
-        "ERP Pirâmide"
-      ],
-      "application": "Sustentação de fluxos administrativos e assistenciais; consultas em Oracle e SQL Server para investigação de inconsistências."
-    },
-    {
-      "type": "hard",
-      "icon": "target",
-      "title": "Implantações e go-live",
-      "description": "Coordenação técnica e participação em testes, homologação, viradas e estabilização.",
-      "tags": [
-        "Implantação",
-        "Go-live",
-        "Contingência"
-      ],
-      "application": "Atuação na transição Nexdom e na implantação de sistemas assistenciais, com articulação entre equipes internas e fornecedores."
-    },
-    {
-      "type": "hard",
-      "icon": "book",
-      "title": "Demandas e governança em sistemas",
-      "description": "Organização e acompanhamento técnico de demandas, documentação e mudanças sistêmicas.",
-      "tags": [
-        "Demandas",
-        "Releases",
-        "Documentação"
-      ],
-      "application": "Acompanhamento de prioridades, prazos e planos de ação nas iniciativas sob atuação, conforme direcionamento da liderança."
-    },
-    {
-      "type": "hard",
-      "icon": "code",
-      "title": "Ferramentas e geração de arquivos",
-      "description": "Criação de soluções complementares para tratamento, conferência e exportação de arquivos.",
-      "tags": [
-        "ISSQN",
-        "Favorecidos",
-        "Conferência"
-      ],
-      "application": "Soluções para exportação de ISSQN, tratamento de favorecidos e conferência de faturas, sem customização do sistema corporativo."
-    },
-    {
-      "type": "hard",
-      "icon": "database",
-      "title": "Integrações, testes e homologação",
-      "description": "Análise da comunicação entre sistemas e validação de fluxos de integração.",
-      "tags": [
-        "SOAP / XML",
-        "TISS",
-        "Postman"
-      ],
-      "application": "Planejamento e execução de testes, homologação e contingência nas integrações entre MK-Saúde e SGU Nexdom."
-    },
-    {
-      "type": "soft",
-      "icon": "target",
-      "title": "Resolução de problemas",
-      "description": "Análise de situações, antecipação de riscos e proposição de soluções práticas.",
-      "tags": [
-        "Investigação",
-        "Prevenção",
-        "Soluções práticas"
-      ],
-      "application": "Análise de incidentes e de seus impactos para orientar correções e alternativas de atendimento."
-    },
-    {
-      "type": "soft",
-      "icon": "people",
-      "title": "Inteligência emocional",
-      "description": "Reconhecimento de frustrações, respeito às diferentes opiniões e cuidado com os relacionamentos.",
-      "tags": [
-        "Autopercepção",
-        "Respeito",
-        "Relacionamento"
-      ],
-      "application": "Diálogo com liderança, usuários e fornecedores, com apresentação de alternativas e respeito às decisões."
-    },
-    {
-      "type": "soft",
-      "icon": "book",
-      "title": "Comunicação e transferência de conhecimento",
-      "description": "Orientação com clareza e adaptação das explicações para facilitar o aprendizado.",
-      "tags": [
-        "Clareza",
-        "Orientação",
-        "Aprendizado"
-      ],
-      "application": "Orientação técnica de analistas, documentação de procedimentos e apoio à compreensão dos sistemas."
-    },
-    {
-      "type": "soft",
-      "icon": "database",
-      "title": "Pensamento analítico e crítico",
-      "description": "Avaliação de alternativas e questionamento de situações para compreender as causas dos problemas.",
-      "tags": [
-        "Análise crítica",
-        "Causa raiz",
-        "Alternativas"
-      ],
-      "application": "Investigação com logs, consultas SQL e regras de negócio antes da definição do encaminhamento técnico."
-    },
-    {
-      "type": "soft",
-      "icon": "flow",
-      "title": "Liderança colaborativa",
-      "description": "Compartilhamento de conhecimento, incentivo à autonomia e reconhecimento das competências da equipe.",
-      "tags": [
-        "Colaboração",
-        "Autonomia",
-        "Reconhecimento"
-      ],
-      "application": "Atuação como referência técnica e apoio ao desenvolvimento de colegas, sem pressupor gestão formal de pessoas."
-    },
-    {
-      "type": "soft",
-      "icon": "spark",
-      "title": "Adaptabilidade e resiliência",
-      "description": "Abertura a mudanças, desenvolvimento de alternativas e aprendizado com os resultados.",
-      "tags": [
-        "Flexibilidade",
-        "Aprendizado",
-        "Resiliência"
-      ],
-      "application": "Participação em transições de sistemas e na absorção de conhecimentos para novos desafios de sustentação."
-    }
-  ],
-  "cases": [
-    {
-      "id": "orientamed",
-      "title": "OrientaMed",
-      "category": "Proposta",
-      "status": "Proposta finalista",
-      "tags": [
-        "Inovação",
-        "Saúde",
-        "Protótipo"
-      ],
-      "summary": "Nova proposta finalista do 2º Programa de Inovação da Unimed Divinópolis.",
-      "context": "Diante de um sintoma ou dúvida, qual cuidado o beneficiário deve procurar? A proposta busca apoiar essa orientação antes do atendimento.",
-      "contribution": "Estruturação de uma proposta de inovação com protótipo público para apresentação da jornada.",
-      "result": "Proposta finalista, com protótipo demonstrativo. Implantação produtiva não informada.",
-      "evidence": "Condição de finalista confirmada pelo profissional."
-    },
-    {
-      "id": "transicao-erp",
-      "title": "Transição de sistemas críticos",
-      "category": "Implantação",
-      "status": "Implantação concluída",
-      "tags": [
-        "ERP",
-        "Go-live",
-        "Continuidade"
-      ],
-      "summary": "Coordenação técnica na transição de sistemas de uma operadora de saúde.",
-      "context": "Manter a continuidade assistencial durante a mudança de sistemas e fluxos de trabalho.",
-      "contribution": "Atuação como líder técnico e ponto focal, articulando áreas internas e fornecedores na virada e na estabilização.",
-      "result": "Implantação simultânea de quatro sistemas críticos sem interrupção assistencial e estabilização das áreas sob atuação em aproximadamente 15 dias.",
-      "evidence": "Informações e resultados descritos no currículo fornecido pelo profissional."
-    },
-    {
-      "id": "integracao-tiss",
-      "title": "Integração entre sistemas assistenciais",
-      "category": "Integração",
-      "status": "Integração implantada",
-      "tags": [
-        "TISS",
-        "Homologação",
-        "Contingência"
-      ],
-      "summary": "Testes e preparação da migração de integrações usadas por prestadores.",
-      "context": "Adequar a comunicação entre sistemas assistenciais e de gestão durante uma migração.",
-      "contribution": "Coordenação técnica de testes, homologação e contingência, com interlocução entre prestadores e fornecedores.",
-      "result": "Migração de aproximadamente 90% dos consultórios no dia da virada, com continuidade assistencial preservada.",
-      "evidence": "Informações e resultados descritos no currículo fornecido pelo profissional."
-    },
-    {
-      "id": "sistema-assistencial",
-      "title": "Implantação de prontuário eletrônico",
-      "category": "Implantação",
-      "status": "Implantado e sustentado",
-      "tags": [
-        "Prontuário eletrônico",
-        "Parametrização",
-        "Treinamento"
-      ],
-      "summary": "Implantação e apoio à adoção de sistemas em consultórios e clínicas.",
-      "context": "Disponibilizar agenda, autorização e prontuário eletrônico aos profissionais de saúde.",
-      "contribution": "Atuação na implantação, parametrização, treinamento e sustentação da solução assistencial.",
-      "result": "Implantação em mais de 100 consultórios e clínicas, com prontuário eletrônico disponibilizado para mais de 200 profissionais de saúde.",
-      "evidence": "Informações e resultados descritos no currículo fornecido pelo profissional."
-    },
-    {
-      "id": "adequacao-regulatoria",
-      "title": "Adequação de sistemas ao atendimento",
-      "category": "Processos",
-      "status": "Participação em adequação",
-      "tags": [
-        "Requisitos",
-        "CRM",
-        "Regulação"
-      ],
-      "summary": "Articulação técnica para adequações relacionadas à RN 623 da ANS.",
-      "context": "Traduzir necessidades de atendimento em requisitos, parametrizações e alternativas de contingência.",
-      "contribution": "Mobilização de áreas internas e fornecedores, definição técnica e participação nas adequações do CRM.",
-      "result": "Requisitos e alternativas definidos para apoiar o atendimento ao prazo regulatório.",
-      "evidence": "Informações e resultados descritos no currículo fornecido pelo profissional."
-    },
-    {
-      "id": "autonomia-erp",
-      "title": "Autonomia interna no ERP Pirâmide MV",
-      "category": "Processos",
-      "status": "Novo desafio em andamento",
-      "tags": [
-        "ERP",
-        "Documentação",
-        "Autonomia"
-      ],
-      "summary": "Absorção do conhecimento da consultoria para apoiar a sustentação interna.",
-      "context": "Novo desafio: ampliar a autonomia da equipe nas demandas do ERP Pirâmide MV e reduzir a dependência de consultores externos.",
-      "contribution": "Acompanhamento da consultoria, documentação de processos e apoio à sustentação do sistema.",
-      "result": "Absorção de conhecimento e documentação em andamento para fortalecer a sustentação interna e reduzir gradualmente a dependência de consultores.",
-      "evidence": "Informações e resultados descritos no currículo fornecido pelo profissional."
-    }
-  ],
-  "github": {
-    "username": "gustavoldiv",
-    "timeoutMs": 6500,
-    "maxPages": 3,
-    "exclude": [
-      "portifolio",
-      "curriculo",
-      "orientamed"
-    ],
-    "reviewedAt": "10/10/2026",
-    "curated": {
-      "issqn-divinopolis": {
-        "title": "Exportador de ISSQN",
-        "category": "Ferramenta",
-        "priority": 1,
-        "description": "Geração de arquivo TXT de ISSQN a partir de planilhas, em uma solução complementar ao sistema corporativo."
-      },
-      "finan_fornecedor_favorecido": {
-        "title": "Conversor de favorecidos",
-        "category": "Ferramenta",
-        "priority": 2,
-        "description": "Conversão entre XML e Excel, com tratamento de duplicidades e relatório de inconsistências cadastrais."
-      },
-      "cont_antecipacao_contas_faturas": {
-        "title": "Conferência de faturas",
-        "category": "Ferramenta",
-        "priority": 3,
-        "description": "Fluxo para organizar planilhas e gerar arquivos SQL para revisão. A aplicação não executa comandos no banco."
-      },
-      "tratador_caracteres": {
-        "title": "Tratamento e padronização de dados",
-        "category": "Ferramenta",
-        "priority": 4,
-        "description": "Tratamento de dados com remoção de caracteres especiais e geração de scripts SQL para ajustes no banco de dados."
-      }
-    },
-    "fallback": [
-      {
-        "name": "issqn-divinopolis",
-        "description": null,
-        "language": "HTML",
-        "html_url": "https://github.com/gustavoldiv/issqn-divinopolis"
-      },
-      {
-        "name": "finan_fornecedor_favorecido",
-        "description": null,
-        "language": "HTML",
-        "html_url": "https://github.com/gustavoldiv/finan_fornecedor_favorecido"
-      },
-      {
-        "name": "cont_antecipacao_contas_faturas",
-        "description": null,
-        "language": "HTML",
-        "html_url": "https://github.com/gustavoldiv/cont_antecipacao_contas_faturas"
-      },
-      {
-        "name": "tratador_caracteres",
-        "description": null,
-        "language": "HTML",
-        "html_url": "https://github.com/gustavoldiv/tratador_caracteres"
-      }
-    ]
-  },
-  "problems": [
-    {
-      "icon": "people",
-      "title": "Área de negócio",
-      "challenge": "A necessidade chega à TI, mas as regras, prioridades e expectativas ainda não estão claras.",
-      "action": "Contribuição na escuta das áreas, análise funcional, definição de requisitos e alinhamento com fornecedores.",
-      "value": "Maior clareza sobre o problema, os requisitos e o encaminhamento técnico da solução.",
-      "tags": [
-        "Requisitos",
-        "Comunicação",
-        "Visão sistêmica"
-      ]
-    },
-    {
-      "icon": "flow",
-      "title": "Integrações",
-      "challenge": "Processos dependem de trocas de informações e da continuidade entre diferentes sistemas.",
-      "action": "Contribuição na análise das integrações, testes, homologação e articulação de contingências com as equipes envolvidas.",
-      "value": "Apoio à continuidade operacional durante transições e mudanças nas integrações.",
-      "tags": [
-        "Integrações",
-        "Testes",
-        "Homologação"
-      ]
-    },
-    {
-      "icon": "database",
-      "title": "Falhas e inconsistências na operação",
-      "challenge": "Incidentes e divergências exigem entender tanto os dados quanto o processo que os gerou.",
-      "action": "Contribuição na investigação com SQL, análise das regras de negócio e acompanhamento de ajustes com usuários e fornecedores.",
-      "value": "Identificação de causas e subsídios técnicos para correção de falhas e inconsistências.",
-      "tags": [
-        "SQL",
-        "Sustentação",
-        "Análise de causa"
-      ]
-    },
-    {
-      "icon": "spark",
-      "title": "Rotinas manuais e retrabalho",
-      "challenge": "Exportações de arquivos e atividades repetitivas consomem tempo das equipes.",
-      "action": "Contribuição na criação de soluções para geração de arquivos e na estruturação de propostas de automação com análise de viabilidade.",
-      "value": "Alternativas para simplificar rotinas e avaliar a viabilidade de automações.",
-      "tags": [
-        "Arquivos",
-        "Melhoria de processos",
-        "RPA · propostas"
-      ]
-    },
-    {
-      "icon": "grid",
-      "title": "Multiplicador de conhecimento",
-      "challenge": "Novo desafio em andamento: ampliar o conhecimento interno do ERP e reduzir a dependência de consultores externos.",
-      "action": "Contribuição na absorção de conhecimento, documentação dos processos e compartilhamento técnico com a equipe.",
-      "value": "Construção de autonomia interna na sustentação e evolução dos sistemas.",
-      "tags": [
-        "Documentação",
-        "ERP",
-        "Compartilhamento"
-      ]
-    }
-  ],
-  "innovation": {
-    "eyebrow": "2º lugar · Programa Uníssono 2025",
-    "title": "RPAMed",
-    "organization": "Unimed Divinópolis",
-    "description": "Da proposta premiada à mobilização de novas iniciativas de automação.",
-    "summary": "Autoria e estruturação técnica da proposta de automação da conciliação bancária, com mapeamento do processo, análise de viabilidade e apresentação ao Comitê de Inovação.",
-    "currentTitle": "1ª iniciativa em desenvolvimento",
-    "current": "Automação da integração de notas fiscais de serviços, com acompanhamento do fornecedor, coordenação técnica e acompanhamento de indicadores conforme a evolução da iniciativa.",
-    "impact": "A proposta despertou o interesse de outros setores e mobilizou a revisão e documentação de processos para identificar oportunidades de otimização e automação.",
-    "status": "Desenvolvimento / configuração",
-    "image": "assets/rpamed-premiacao.png",
-    "imageAlt": "Registro da premiação de 2º lugar no Programa Uníssono 2025, com Gustavo Lucas e participantes segurando troféu e certificado.",
-    "imageCaption": "Premiação Programa Uníssono · novembro de 2025",
-    "milestones": [
-      {
-        "label": "Reconhecimento",
-        "text": "2º lugar no programa de inovação."
-      },
-      {
-        "label": "Mobilização",
-        "text": "Interesse de outras áreas e revisão de processos."
-      },
-      {
-        "label": "Implementação",
-        "text": "1ª automação em desenvolvimento."
-      }
-    ]
-  },
   "courses": [
     {
       "title": "Masterclass Hiperautomação",
@@ -592,6 +174,69 @@ window.PORTFOLIO_CONFIG = {
       "provider": "Udemy",
       "year": "2021",
       "featured": false
+    }
+  ],
+  "languages": [],
+  "cases": [
+    {
+      "id": "transicao-erp",
+      "title": "Transição de sistemas críticos",
+      "category": "Implantação",
+      "status": "Implantação concluída",
+      "tags": [
+        "ERP",
+        "Go-live",
+        "Continuidade"
+      ],
+      "summary": "Coordenação técnica na transição de sistemas de uma operadora de saúde.",
+      "context": "Manter a continuidade assistencial durante a mudança de sistemas e fluxos de trabalho.",
+      "contribution": "Atuação como líder técnico e ponto focal, articulando áreas internas e fornecedores na virada e na estabilização.",
+      "result": "Implantação simultânea de quatro sistemas críticos sem interrupção assistencial e estabilização das áreas sob atuação em aproximadamente 15 dias."
+    },
+    {
+      "id": "integracao-tiss",
+      "title": "Integração entre sistemas assistenciais",
+      "category": "Integração",
+      "status": "Integração implantada",
+      "tags": [
+        "TISS",
+        "Homologação",
+        "Contingência"
+      ],
+      "summary": "Testes e preparação da migração de integrações usadas por prestadores.",
+      "context": "Adequar a comunicação entre sistemas assistenciais e de gestão durante uma migração.",
+      "contribution": "Coordenação técnica de testes, homologação e contingência, com interlocução entre prestadores e fornecedores.",
+      "result": "Migração de aproximadamente 90% dos consultórios no dia da virada, com continuidade assistencial preservada."
+    },
+    {
+      "id": "adequacao-regulatoria",
+      "title": "Adequação de sistemas ao atendimento",
+      "category": "Processos",
+      "status": "Participação em adequação",
+      "tags": [
+        "Requisitos",
+        "CRM",
+        "Regulação"
+      ],
+      "summary": "Articulação técnica para adequações relacionadas à RN 623 da ANS.",
+      "context": "Traduzir necessidades de atendimento em requisitos, parametrizações e alternativas de contingência.",
+      "contribution": "Mobilização de áreas internas e fornecedores, definição técnica e participação nas adequações do CRM.",
+      "result": "Requisitos e alternativas definidos para apoiar o atendimento ao prazo regulatório."
+    },
+    {
+      "id": "autonomia-erp",
+      "title": "Autonomia interna no ERP Pirâmide MV",
+      "category": "Processos",
+      "status": "Novo desafio em andamento",
+      "tags": [
+        "ERP",
+        "Documentação",
+        "Autonomia"
+      ],
+      "summary": "Absorção do conhecimento da consultoria para apoiar a sustentação interna.",
+      "context": "Novo desafio: ampliar a autonomia da equipe nas demandas do ERP Pirâmide MV e reduzir a dependência de consultores externos.",
+      "contribution": "Acompanhamento da consultoria, documentação de processos e apoio à sustentação do sistema.",
+      "result": "Absorção de conhecimento e documentação em andamento para fortalecer a sustentação interna e reduzir gradualmente a dependência de consultores."
     }
   ]
 };
