@@ -21,9 +21,18 @@ window.PORTFOLIO_CONFIG = {
       "Perfil com resolução de problemas, inteligência emocional e pensamento analítico e crítico. Comunicação orientada à transferência de conhecimento, liderança colaborativa e adaptabilidade para lidar com mudanças e aprender com os resultados. Atuação técnica alinhada às prioridades da liderança, com respeito às diferentes opiniões e incentivo à autonomia da equipe."
     ],
     "facts": [
-      "18 anos em tecnologia\ndesde 2008",
-      "Desde 2019\nna saúde suplementar",
-      "TI + Governança + Negócio"
+      {
+        "value": "18 anos",
+        "label": "Trajetória em tecnologia"
+      },
+      {
+        "value": "7 anos",
+        "label": "Tecnologia no setor de saúde"
+      },
+      {
+        "value": "TI + Negócio",
+        "label": "Conexão entre áreas"
+      }
     ],
     "contactLabel": "Enviar mensagem para Gustavo",
     "positioning": "Interface entre TI e negócio"

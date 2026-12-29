@@ -10,8 +10,21 @@
   }
   byId('headline').textContent = person.headline;
   byId('intro').textContent = person.introduction;
-  byId('paper').textContent = [person.location, person.email, person.whatsapp, person.linkedin].join(' · ');
-  person.facts.forEach(fact => add(byId('facts'), 'div', fact));
+  byId('paper').textContent = person.location;
+  const printContacts = byId('print-contacts');
+  for (const [label, text, href] of [
+    ['E-mail', person.email, 'mailto:' + person.email],
+    ['Telefone', person.whatsapp, 'tel:+55' + person.whatsapp.replace(/\D/g,'')],
+    ['LinkedIn', person.linkedin, person.linkedin]
+  ]) {
+    add(printContacts, 'strong', label);
+    add(printContacts, 'a', text).href = href;
+  }
+  person.facts.forEach(({value,label}) => {
+    const column = add(byId('facts'), 'div');
+    add(column, 'strong', value);
+    add(column, 'span', label);
+  });
   for (const item of data.cases) {
     const panel = add(byId('projects'), 'details');
     const title = add(panel, 'summary', item.title);
@@ -74,7 +87,7 @@
   if (data.languages.length) qualification('languages','Idiomas',data.languages.join(' · '));
   const contacts = [
     [person.email, 'mailto:'+person.email, 'M2 5h20v14H2zM2 5l10 8L22 5'],
-    ['WhatsApp · '+person.whatsapp, 'https://wa.me/55'+person.whatsapp.replace(/\D/g,''), 'M4 17a10 10 0 1 1 4 4l-6 1zM8 7l2 3-1 1q1 3 4 4l1-1 3 1q0 3-3 3Q6 15 6 9q0-2 2-2z'],
+    ['WhatsApp', 'https://wa.me/55'+person.whatsapp.replace(/\D/g,''), 'M4 17a10 10 0 1 1 4 4l-6 1zM8 7l2 3-1 1q1 3 4 4l1-1 3 1q0 3-3 3Q6 15 6 9q0-2 2-2z'],
     ['Conectar no LinkedIn', person.linkedin, 'M4 9v12M4 4v.3M10 21V9m0 5c0-6 10-7 10 0v7'],
     ['Ver perfil no GitHub', person.github, 'M9 22v-3q-4 1-5-2l-2-2m13 7v-3q0-2-1-3c6 0 9-6 6-10l-.2-4-4 2q-4-1-8 0L4 2v4c-3 4 0 10 6 10q-1 1-1 3']
   ];

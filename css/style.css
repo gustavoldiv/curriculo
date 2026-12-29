@@ -8,14 +8,12 @@ a:hover,summary:hover,button:hover{text-decoration:underline;text-underline-offs
 :focus-visible{outline:3px solid #c36a23;outline-offset:4px}
 .skip{position:fixed;top:-100px;background:white;z-index:9}.skip:focus{top:10px}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.bar,.brand,nav,.actions,summary{display:flex;align-items:center;gap:16px}
-.bar{justify-content:space-between;height:76px}
-.brand,nav a{color:var(--ink)}
-.brand{font-size:19px;letter-spacing:-.6px;gap:10px}
-.brand b{background:var(--green);color:white;padding:6px 10px;border-radius:11px;font-size:16px}
+.bar,nav,.actions,summary{display:flex;align-items:center;gap:16px}
+.bar{justify-content:flex-end;height:76px}
+nav a{color:var(--ink)}
 nav{gap:clamp(14px,2vw,32px);font-size:15px}
 nav a:last-child,nav a:hover{color:var(--green)}
-#menu,#paper,.sr-only,.evolution-skills strong{display:none}
+#menu,#paper,#print-contacts,.sr-only,.evolution-skills strong{display:none}
 .hero{display:grid;grid-template-columns:1fr 32%;align-items:center;gap:6%;padding:clamp(40px,5vw,78px) 0}
 .hero img,.cards img{width:100%;height:auto;border-radius:20px;display:block}
 h1,h2,h3,p{margin:0}
@@ -31,8 +29,11 @@ h1{font-size:clamp(35px,4.25vw,56px);margin:14px 0 20px}
 .primary,.button:hover,.evolution-reset:hover{background:var(--green);color:white;border-color:var(--green);text-decoration:none}
 .primary:hover{background:#004c43}
 #facts,.cards,footer{display:grid;grid-template-columns:repeat(3,1fr)}
-#facts{border-block:1px solid var(--line);align-items:center;white-space:pre-line;padding:22px 0;color:var(--green);font-size:clamp(15px,1.35vw,19px);font-weight:650;text-align:center;letter-spacing:-.02em}
-#facts div+div{border-left:1px solid var(--line)}
+#facts{border-radius:18px;background:linear-gradient(110deg,#174b94,#11546e 58%,#233f76);border:1px solid #639eca;color:white;padding:28px 0}
+#facts div{padding:0 clamp(20px,2.5vw,36px);display:grid;gap:10px}
+#facts div+div{border-left:1px solid #ffffff52}
+#facts strong{font-size:clamp(26px,2.7vw,37px);letter-spacing:-.04em;line-height:1.25}
+#facts span{font-size:clamp(14px,1.15vw,16px);color:#f1f7ff}
 .block{padding:66px 0}
 .block+.block{border-top:1px solid var(--line)}
 h2{font-size:clamp(34px,3.4vw,48px);margin-bottom:32px}
@@ -84,6 +85,13 @@ li:nth-child(4n+3) svg{background:#faeaf1;stroke:#ba3560}
 li:nth-child(4n) svg{background:#fff0d9;stroke:#96590a}
 #formacao h3{color:var(--green);margin-bottom:20px}
 #formacao article{padding:13px 0}
+@media screen{
+ #formacao .columns{gap:24px}
+ #formacao .columns>div{padding:clamp(20px,2.3vw,32px);border-radius:16px;border:1px solid var(--line);background:white}
+ #formacao .columns>div:first-child{background:#e2f2e9;border-color:#bedbcd;border-top:4px solid var(--green);padding-top:calc(clamp(20px,2.3vw,32px) - 3px)}
+ #education article{border-color:#bad8ca}
+ #formacao article:last-child{padding-bottom:0}
+}
 .evolution-filters:not([hidden]){display:grid;grid-template-columns:1fr 1fr 1.5fr auto;gap:16px;align-items:end}
 label{font-size:14px;font-weight:bold}
 select{display:block;width:100%;font:inherit;background:white;border:1px solid #a9beb9;border-radius:8px;color:var(--ink);height:47px;padding:0 10px}
@@ -135,8 +143,8 @@ nav.open{display:grid}
 #intro{font-size:16px;margin:12px auto 18px}
 .button{padding:10px 13px;font-size:14px}
 .actions{gap:8px}
-#facts{gap:8px;padding:18px 0}
-#facts div+div{border:none}
+#facts{gap:0;padding:4px 22px}
+#facts div+div{border-left:none;border-top:1px solid #ffffff52}
 .block{padding:40px 0}
 #projects summary{display:grid;grid-template-columns:1fr auto;gap:5px}
 #projects summary span{grid-area:2/1;margin:0}
@@ -146,7 +154,7 @@ nav.open{display:grid}
 .evolution-skill-filter,.evolution-reset{grid-column:1/-1}
 .other,#connection{padding:20px}
 #links a{font-size:15px;gap:6px}
-#facts div{padding:5px 0}
+#facts div{padding:16px 0;gap:3px}
 footer span,footer button{text-align:center}
 }
 @page{size:A4;margin:13mm 14mm}
@@ -159,7 +167,11 @@ footer span,footer button{text-align:center}
  h1{font-size:24pt;margin:4pt 0}
  #headline{font-size:12pt}
  #intro{margin:4pt 0}
- #facts{padding:6pt 0;font-size:8pt}
+ #facts{padding:5pt 0;background:none;color:var(--green);border:1px solid var(--line);border-radius:6pt}
+ #facts div{padding:0 10pt;gap:1pt}
+ #facts div+div{border-color:var(--line)}
+ #facts strong{font-size:11pt}
+ #facts span{font-size:8pt;color:var(--ink)}
  .block{padding:10pt 0}
  h2{font-size:17pt;margin-bottom:7pt;break-after:avoid}
  h3,.cards h3,#projects summary{font-size:11pt;margin:0}
@@ -204,4 +216,8 @@ footer span,footer button{text-align:center}
  .cards small,#projects summary span{display:none}
  #jobs article:before{top:0}
  #jobs li{margin-bottom:2pt}
+}
+@media print{
+ #print-contacts{display:grid;grid-template-columns:58pt 1fr;gap:3pt 6pt;margin-top:9pt;padding-top:7pt;border-top:1px solid var(--line)}
+ #print-contacts a{font-weight:400;color:var(--ink)}
 }
