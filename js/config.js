@@ -30,8 +30,8 @@ window.PORTFOLIO_CONFIG = {
         "label": "na saúde suplementar"
       },
       {
-        "value": "TI + Governança",
-        "label": "+ Negócio"
+        "value": "3 especializações",
+        "label": "Gestão, governança e inovação em TI"
       }
     ],
     "contactLabel": "Enviar mensagem para Gustavo",
@@ -42,19 +42,15 @@ window.PORTFOLIO_CONFIG = {
       "period": "Jun. 2025 - atual",
       "role": "Analista de Sistemas Sênior",
       "organization": "Unimed Divinópolis",
-      "description": "Análise de negócios, sistemas corporativos e integrações, com interlocução entre áreas internas e fornecedores e orientação técnica de analistas.",
+      "description": "Atuo na governança de TI e de sistemas corporativos, na análise de negócios e na liderança técnica da equipe, com foco na melhoria dos processos e na autonomia das áreas.",
       "activities": [
-        "Levantamento e análise das necessidades das áreas, avaliação de regras e funcionalidades existentes e elaboração de especificações funcionais, fluxos e documentação.",
-        "Investigação e resolução de incidentes com logs, auditorias e consultas em Oracle e SQL Server, incluindo desenvolvimento e manutenção de views, procedures, triggers e relatórios.",
-        "Mapeamento e melhoria de processos com BPMN/Heflo, em conjunto com as áreas usuárias na definição de fluxos e regras sistêmicas.",
-        "Apoio sistêmico a Financeiro, Contabilidade, Faturamento, Compras, Atendimento e processos assistenciais, incluindo cobrança, ISSQN, ajustes contábeis e aprovação de compras.",
-        "Atuação como ponto focal entre negócio, TI, fornecedores e prestadores durante implantações, integrações e resolução de problemas críticos.",
-        "Criação de soluções para exportação de arquivos destinados a obrigações legais e envio ao banco, sem necessidade de customização do sistema.",
-        "Orientação técnica de cinco analistas juniores, documentação, compartilhamento de conhecimento e participação no Programa Colaborador Padrinho.",
-        "Análise de releases do SGU Nexdom, correções, alterações regulatórias e funcionalidades, com apresentação às áreas e acompanhamento da homologação.",
-        "Estruturação de chamados complexos com escopo, evidências e impactos antes do encaminhamento ao fornecedor.",
-        "Acompanhamento técnico-funcional de demandas, prioridades, prazos e planos de ação, conforme direcionamento da liderança.",
-        "Acompanhamento do fornecedor, coordenação técnica e planejamento do acompanhamento de indicadores na 1ª iniciativa de automação: integração de notas fiscais de serviços, em desenvolvimento."
+        "Governança de TI e de sistemas corporativos, com foco em conformidade, qualidade, padronização e melhoria contínua.",
+        "Análise de negócios, levantamento de requisitos, definição de soluções e otimização de processos organizacionais.",
+        "Gestão do ciclo de vida de sistemas corporativos, contemplando implantação, integração, sustentação e evolução tecnológica.",
+        "Desenvolvimento de soluções de negócio utilizando inteligência artificial, automação e análise de dados, com foco em eficiência operacional e autonomia das áreas.",
+        "Articulação entre áreas de negócio, equipes técnicas e fornecedores, acompanhando demandas, prioridades, riscos e entregas.",
+        "Análise e resolução de incidentes complexos, garantindo a integridade das informações e a continuidade operacional.",
+        "Liderança técnica, mentoria de analistas, gestão do conhecimento e desenvolvimento da autonomia da equipe."
       ],
       "brand": "unimed"
     },
@@ -188,52 +184,44 @@ window.PORTFOLIO_CONFIG = {
   "languages": [],
   "cases": [
     {
-      "id": "transicao-erp",
-      "title": "Transição de sistemas críticos",
-      "category": "Implantação",
+      "title": "Digitalização do atendimento assistencial",
       "status": "Implantação concluída",
-      "tags": [
-        "Liderança",
-        "Colaboração",
-        "Resolução de problemas"
-      ],
-      "summary": "Coordenei a transição simultânea de quatro sistemas críticos com as equipes internas e os fornecedores. O atendimento continuou sem interrupções e as áreas que acompanhei estabilizaram a operação em cerca de 15 dias."
-    },
-    {
-      "id": "integracao-tiss",
-      "title": "Integração entre sistemas assistenciais",
-      "category": "Integração",
-      "status": "Integração implantada",
+      "summary": "Implantei e configurei o prontuário eletrônico para mais de 200 profissionais de saúde em mais de 100 clínicas e consultórios. Treinei as equipes e acompanhei a adoção do sistema nas rotinas de atendimento.",
       "tags": [
         "Transformação digital",
-        "Qualidade",
-        "Colaboração"
-      ],
-      "summary": "Coordenei os testes de integração, a homologação e o plano de contingência com prestadores e fornecedores. Cerca de 90% dos consultórios migraram no dia da virada, sem interrupção do atendimento."
+        "Colaboração",
+        "Experiência do cliente"
+      ]
     },
     {
-      "id": "adequacao-regulatoria",
-      "title": "Adequação de sistemas ao atendimento",
-      "category": "Processos",
-      "status": "Participação em adequação",
+      "title": "Governança e conformidade regulatória",
+      "status": "2 fases da DeRE entregues no prazo",
+      "summary": "Trabalhei com a Contabilidade na validação do sistema e na homologação dos eventos D-1001, D-1011, D-1101 e D-1106. Acompanhei as demandas técnicas até a entrega das duas fases da DeRE dentro dos prazos estabelecidos.",
       "tags": [
         "Governança",
-        "Comunicação",
-        "Melhoria de processos"
-      ],
-      "summary": "Traduzi as necessidades de atendimento em requisitos para o CRM e participei das adequações à RN 623 da ANS. Com as áreas internas e os fornecedores, defini alternativas de contingência para apoiar o cumprimento do prazo regulatório."
+        "Qualidade",
+        "Colaboração"
+      ]
     },
     {
-      "id": "autonomia-erp",
-      "title": "Autonomia interna no ERP Pirâmide MV",
-      "category": "Processos",
-      "status": "Novo desafio em andamento",
+      "title": "Homologação e certificação do PTU Online V10",
+      "status": "Certificação concluída",
+      "summary": "Participei da homologação do PTU Online V10 no SGU, validando os processos de intercâmbio entre Unimeds. Após o cumprimento do plano de testes, a Unimed Divinópolis concluiu a certificação da Unimed do Brasil.",
       "tags": [
-        "Autonomia",
-        "Colaboração",
-        "Melhoria contínua"
-      ],
-      "summary": "Acompanho a consultoria do ERP Pirâmide MV, documento os processos e apoio a equipe na solução de demandas. O trabalho busca ampliar a autonomia da TI e reduzir a dependência de consultores externos."
+        "Qualidade",
+        "Governança",
+        "Resolução de problemas"
+      ]
+    },
+    {
+      "title": "Governança de processos e gestão do conhecimento",
+      "status": "Melhoria contínua",
+      "summary": "Atuei como ponto focal na elaboração, revisão e atualização de manuais, fluxos e procedimentos de TI. Trabalhei com as áreas de negócio, Governança e TI para padronizar atividades e compartilhar o conhecimento da equipe.",
+      "tags": [
+        "Governança",
+        "Melhoria contínua",
+        "Melhoria de processos"
+      ]
     }
   ]
 };
