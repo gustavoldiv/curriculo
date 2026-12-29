@@ -23,6 +23,7 @@
   person.facts.forEach(({value,label}) => {
     const column = add(byId('facts'), 'div');
     add(column, 'strong', value);
+    column.append(' ');
     add(column, 'span', label);
   });
   for (const item of data.cases) {
@@ -60,7 +61,7 @@
     ['Experiência do cliente','M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M8 14q4 5 8 0M9 9v1m6-1v1'],
     ['Organização e planejamento','M3 5h18v16H3zM3 10h18M8 3v4m8-4v4M8 15l3 3 5-5']
   ];
-  skills.push(['Integração de sistemas','M3 3h7v7H3zM14 14h7v7h-7zM10 6h8v5M6 10v8h5']);
+  const networkIcon = 'M3 3h7v7H3zM14 14h7v7h-7zM10 6h8v5M6 10v8h5';
   function icon(path) {
     const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
     svg.setAttribute('viewBox','0 0 24 24');
@@ -75,7 +76,7 @@
     add(byId(group), 'li', title).prepend(icon(path));
   }
   document.querySelectorAll('#connection li').forEach((row,i) => {
-    row.prepend(icon(skills[[6,11,2][i]][1]));
+    row.prepend(icon([skills[6][1],networkIcon,skills[2][1]][i]));
   });
   function qualification(id, title, description) {
     const row = add(byId(id), 'article');

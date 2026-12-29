@@ -23,15 +23,15 @@ window.PORTFOLIO_CONFIG = {
     "facts": [
       {
         "value": "18 anos",
-        "label": "Trajetória em tecnologia"
+        "label": "em tecnologia, desde 2008"
       },
       {
-        "value": "7 anos",
-        "label": "Tecnologia no setor de saúde"
+        "value": "Desde 2019",
+        "label": "na saúde suplementar"
       },
       {
-        "value": "TI + Negócio",
-        "label": "Conexão entre áreas"
+        "value": "TI + Governança",
+        "label": "+ Negócio"
       }
     ],
     "contactLabel": "Enviar mensagem para Gustavo",
@@ -193,9 +193,9 @@ window.PORTFOLIO_CONFIG = {
       "category": "Implantação",
       "status": "Implantação concluída",
       "tags": [
-        "Liderança técnica",
-        "Gestão de mudanças",
-        "Continuidade operacional"
+        "Liderança",
+        "Colaboração",
+        "Resolução de problemas"
       ],
       "summary": "Coordenei a transição simultânea de quatro sistemas críticos com as equipes internas e os fornecedores. O atendimento continuou sem interrupções e as áreas que acompanhei estabilizaram a operação em cerca de 15 dias."
     },
@@ -205,9 +205,9 @@ window.PORTFOLIO_CONFIG = {
       "category": "Integração",
       "status": "Integração implantada",
       "tags": [
-        "Integração de sistemas",
-        "Homologação",
-        "Gestão de riscos"
+        "Transformação digital",
+        "Qualidade",
+        "Colaboração"
       ],
       "summary": "Coordenei os testes de integração, a homologação e o plano de contingência com prestadores e fornecedores. Cerca de 90% dos consultórios migraram no dia da virada, sem interrupção do atendimento."
     },
@@ -217,9 +217,9 @@ window.PORTFOLIO_CONFIG = {
       "category": "Processos",
       "status": "Participação em adequação",
       "tags": [
-        "Análise de requisitos",
-        "Conformidade regulatória",
-        "Articulação entre áreas"
+        "Governança",
+        "Comunicação",
+        "Melhoria de processos"
       ],
       "summary": "Traduzi as necessidades de atendimento em requisitos para o CRM e participei das adequações à RN 623 da ANS. Com as áreas internas e os fornecedores, defini alternativas de contingência para apoiar o cumprimento do prazo regulatório."
     },
@@ -229,9 +229,9 @@ window.PORTFOLIO_CONFIG = {
       "category": "Processos",
       "status": "Novo desafio em andamento",
       "tags": [
-        "Gestão do conhecimento",
-        "Documentação de processos",
-        "Sustentação de ERP"
+        "Autonomia",
+        "Colaboração",
+        "Melhoria contínua"
       ],
       "summary": "Acompanho a consultoria do ERP Pirâmide MV, documento os processos e apoio a equipe na solução de demandas. O trabalho busca ampliar a autonomia da TI e reduzir a dependência de consultores externos."
     }
