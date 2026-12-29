@@ -10,26 +10,23 @@
   }
   byId('headline').textContent = person.headline;
   byId('intro').textContent = person.introduction;
-  byId('paper').textContent = [person.location, person.email, person.linkedin].join(' · ');
+  byId('paper').textContent = [person.location, person.email, person.whatsapp, person.linkedin].join(' · ');
   person.facts.forEach(fact => add(byId('facts'), 'div', fact));
   for (const item of data.cases) {
     const panel = add(byId('projects'), 'details');
     const title = add(panel, 'summary', item.title);
     add(title, 'span', item.status);
-    const grid = add(panel, 'div');
-    grid.className = 'columns';
-    for (const [name, value] of [['Contexto', item.context], ['Minha contribuição', item.contribution], ['Resultado e estágio', item.result], ['Temas', item.tags.join(' · ')]]) {
-      const cell = add(grid, 'div');
-      add(cell, 'strong', name);
-      add(cell, 'p', value);
-    }
+    add(panel, 'p', item.summary);
+    const tags = add(panel, 'ul');
+    tags.setAttribute('aria-label', 'Competências');
+    item.tags.forEach(tag => add(tags, 'li', tag));
   }
   for (const job of data.experience) {
     const row = add(byId('jobs'), 'article');
     add(row, 'small', job.period);
     add(row, 'h3', job.role);
     add(row, 'b', job.organization).className = job.brand;
-    add(row, 'p', job.description);
+    add(add(row, 'p'), 'strong', job.description);
     if (job.activities.length) {
       const panel = add(row, 'details');
       add(panel, 'summary', 'Veja mais');
@@ -50,11 +47,23 @@
     ['Experiência do cliente','M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M8 14q4 5 8 0M9 9v1m6-1v1'],
     ['Organização e planejamento','M3 5h18v16H3zM3 10h18M8 3v4m8-4v4M8 15l3 3 5-5']
   ];
-  for (const [title, path] of skills) {
-    const row = add(byId('skills'), 'li');
-    row.innerHTML = `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${path}"/></svg>`;
-    row.append(title);
+  skills.push(['Integração de sistemas','M3 3h7v7H3zM14 14h7v7h-7zM10 6h8v5M6 10v8h5']);
+  function icon(path) {
+    const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+    svg.setAttribute('viewBox','0 0 24 24');
+    svg.setAttribute('aria-hidden','true');
+    const shape = document.createElementNS(svg.namespaceURI,'path');
+    shape.setAttribute('d',path);
+    svg.append(shape);
+    return svg;
   }
+  for (const [index,[title,path]] of skills.entries()) {
+    const group = [2,4,5,6,9,10].includes(index) ? 'soft' : 'hard';
+    add(byId(group), 'li', title).prepend(icon(path));
+  }
+  document.querySelectorAll('#connection li').forEach((row,i) => {
+    row.prepend(icon(skills[[6,11,2][i]][1]));
+  });
   function qualification(id, title, description) {
     const row = add(byId(id), 'article');
     add(row, 'strong', title);
@@ -63,10 +72,21 @@
   data.education.forEach(x => qualification('education',x.title,[x.kind,x.institution,x.period].join(' · ')));
   data.courses.forEach(x => qualification('courses',x.title,x.provider+' · '+x.year));
   if (data.languages.length) qualification('languages','Idiomas',data.languages.join(' · '));
-  for (const [label,url] of [[person.email,'mailto:'+person.email],['LinkedIn ↗',person.linkedin],['GitHub ↗',person.github]]) {
+  const contacts = [
+    [person.email, 'mailto:'+person.email, 'M2 5h20v14H2zM2 5l10 8L22 5'],
+    ['WhatsApp · '+person.whatsapp, 'https://wa.me/55'+person.whatsapp.replace(/\D/g,''), 'M4 17a10 10 0 1 1 4 4l-6 1zM8 7l2 3-1 1q1 3 4 4l1-1 3 1q0 3-3 3Q6 15 6 9q0-2 2-2z'],
+    ['Conectar no LinkedIn', person.linkedin, 'M4 9v12M4 4v.3M10 21V9m0 5c0-6 10-7 10 0v7'],
+    ['Ver perfil no GitHub', person.github, 'M9 22v-3q-4 1-5-2l-2-2m13 7v-3q0-2-1-3c6 0 9-6 6-10l-.2-4-4 2q-4-1-8 0L4 2v4c-3 4 0 10 6 10q-1 1-1 3']
+  ];
+  for (const [label,url,path] of contacts) {
     const link = add(byId('links'),'a',label);
+    link.prepend(icon(path));
     link.href = url;
-    if (url.startsWith('https:')) { link.target='_blank'; link.rel='noopener'; }
+    if (url.startsWith('https:')) {
+      link.target='_blank';
+      link.rel='noopener';
+      link.append(icon('M6 18L18 6M6 6h12v12'));
+    }
   }
   const menu = byId('menu');
   function toggle(open) {

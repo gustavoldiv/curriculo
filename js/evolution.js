@@ -5,7 +5,7 @@
  if (!section) return;
  const find = id => document.getElementById('evolution-' + id);
  const entries = Array.from(section.querySelectorAll('.evolution-entry'));
- entries.sort((a,b) => b.dataset.date.localeCompare(a.dataset.date));
+ entries.sort((a,b) => a.dataset.date.localeCompare(b.dataset.date));
  entries.forEach(entry => find('list').append(entry));
  const month = find('month'), year = find('year'), skill = find('skill');
  const skillsOf = entry => Array.from(entry.querySelectorAll('.evolution-skills li'), node => node.textContent.trim());
@@ -23,6 +23,7 @@
    find('count').textContent = `Exibindo ${visible.length} de ${filtered.length} ${filtered.length === 1 ? 'atualização' : 'atualizações'}`;
    find('empty').hidden = filtered.length > 0;
    find('more').hidden = find('all').hidden = visible.length >= filtered.length;
+   find('latest').hidden = visible.length >= filtered.length;
    find('less').hidden = visible.length <= 3;
    find('actions').hidden = filtered.length <= 3;
    if (focusIndex !== undefined && visible[focusIndex]) visible[focusIndex].querySelector('h3').focus({preventScroll:true});
@@ -33,6 +34,14 @@
  find('more').addEventListener('click', () => { const previous = limit; limit += 3; render(previous); });
  find('all').addEventListener('click', () => { const previous = limit; limit = matching().length; render(previous); });
  find('less').addEventListener('click', () => { limit = 3; render(0); find('filters').scrollIntoView({block:'start'}); });
+ find('latest').addEventListener('click', () => {
+   const results = matching();
+   limit = results.length;
+   const start = Math.max(0,limit-3);
+   render(start);
+   results[start].scrollIntoView({block:'start'});
+ });
  find('filters').hidden = false;
  render();
 })();
+

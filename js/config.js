@@ -6,10 +6,10 @@ window.PORTFOLIO_CONFIG = {
     "title": "Analista de Sistemas Sênior",
     "specialties": "Sistemas corporativos · Análise de negócios · Integrações",
     "headline": "Análise de negócios, integrações e governança de TI",
-    "introduction": "Conecto necessidades do negócio a sistemas corporativos, processos mais eficientes e equipes com maior autonomia e governança.",
+    "introduction": "Conectando necessidades do negócio a sistemas corporativos, processos mais eficientes e equipes com maior autonomia e governança.",
     "location": "Divinópolis, MG",
     "email": "gustavoldiv@gmail.com",
-    "whatsapp": "",
+    "whatsapp": "(37) 99104-8442",
     "linkedin": "https://www.linkedin.com/in/gustavolucass",
     "github": "https://github.com/gustavoldiv",
     "siteUrl": "https://gustavoldiv.github.io/curriculo/",
@@ -21,8 +21,8 @@ window.PORTFOLIO_CONFIG = {
       "Perfil com resolução de problemas, inteligência emocional e pensamento analítico e crítico. Comunicação orientada à transferência de conhecimento, liderança colaborativa e adaptabilidade para lidar com mudanças e aprender com os resultados. Atuação técnica alinhada às prioridades da liderança, com respeito às diferentes opiniões e incentivo à autonomia da equipe."
     ],
     "facts": [
-      "18 anos em tecnologia, desde 2008",
-      "Desde 2019 na saúde suplementar",
+      "18 anos em tecnologia\ndesde 2008",
+      "Desde 2019\nna saúde suplementar",
       "TI + Governança + Negócio"
     ],
     "contactLabel": "Enviar mensagem para Gustavo",
@@ -184,14 +184,11 @@ window.PORTFOLIO_CONFIG = {
       "category": "Implantação",
       "status": "Implantação concluída",
       "tags": [
-        "ERP",
-        "Go-live",
-        "Continuidade"
+        "Liderança técnica",
+        "Gestão de mudanças",
+        "Continuidade operacional"
       ],
-      "summary": "Coordenação técnica na transição de sistemas de uma operadora de saúde.",
-      "context": "Manter a continuidade assistencial durante a mudança de sistemas e fluxos de trabalho.",
-      "contribution": "Atuação como líder técnico e ponto focal, articulando áreas internas e fornecedores na virada e na estabilização.",
-      "result": "Implantação simultânea de quatro sistemas críticos sem interrupção assistencial e estabilização das áreas sob atuação em aproximadamente 15 dias."
+      "summary": "Coordenei a transição simultânea de quatro sistemas críticos com as equipes internas e os fornecedores. O atendimento continuou sem interrupções e as áreas que acompanhei estabilizaram a operação em cerca de 15 dias."
     },
     {
       "id": "integracao-tiss",
@@ -199,14 +196,11 @@ window.PORTFOLIO_CONFIG = {
       "category": "Integração",
       "status": "Integração implantada",
       "tags": [
-        "TISS",
+        "Integração de sistemas",
         "Homologação",
-        "Contingência"
+        "Gestão de riscos"
       ],
-      "summary": "Testes e preparação da migração de integrações usadas por prestadores.",
-      "context": "Adequar a comunicação entre sistemas assistenciais e de gestão durante uma migração.",
-      "contribution": "Coordenação técnica de testes, homologação e contingência, com interlocução entre prestadores e fornecedores.",
-      "result": "Migração de aproximadamente 90% dos consultórios no dia da virada, com continuidade assistencial preservada."
+      "summary": "Coordenei os testes de integração, a homologação e o plano de contingência com prestadores e fornecedores. Cerca de 90% dos consultórios migraram no dia da virada, sem interrupção do atendimento."
     },
     {
       "id": "adequacao-regulatoria",
@@ -214,14 +208,11 @@ window.PORTFOLIO_CONFIG = {
       "category": "Processos",
       "status": "Participação em adequação",
       "tags": [
-        "Requisitos",
-        "CRM",
-        "Regulação"
+        "Análise de requisitos",
+        "Conformidade regulatória",
+        "Articulação entre áreas"
       ],
-      "summary": "Articulação técnica para adequações relacionadas à RN 623 da ANS.",
-      "context": "Traduzir necessidades de atendimento em requisitos, parametrizações e alternativas de contingência.",
-      "contribution": "Mobilização de áreas internas e fornecedores, definição técnica e participação nas adequações do CRM.",
-      "result": "Requisitos e alternativas definidos para apoiar o atendimento ao prazo regulatório."
+      "summary": "Traduzi as necessidades de atendimento em requisitos para o CRM e participei das adequações à RN 623 da ANS. Com as áreas internas e os fornecedores, defini alternativas de contingência para apoiar o cumprimento do prazo regulatório."
     },
     {
       "id": "autonomia-erp",
@@ -229,14 +220,11 @@ window.PORTFOLIO_CONFIG = {
       "category": "Processos",
       "status": "Novo desafio em andamento",
       "tags": [
-        "ERP",
-        "Documentação",
-        "Autonomia"
+        "Gestão do conhecimento",
+        "Documentação de processos",
+        "Sustentação de ERP"
       ],
-      "summary": "Absorção do conhecimento da consultoria para apoiar a sustentação interna.",
-      "context": "Novo desafio: ampliar a autonomia da equipe nas demandas do ERP Pirâmide MV e reduzir a dependência de consultores externos.",
-      "contribution": "Acompanhamento da consultoria, documentação de processos e apoio à sustentação do sistema.",
-      "result": "Absorção de conhecimento e documentação em andamento para fortalecer a sustentação interna e reduzir gradualmente a dependência de consultores."
+      "summary": "Acompanho a consultoria do ERP Pirâmide MV, documento os processos e apoio a equipe na solução de demandas. O trabalho busca ampliar a autonomia da TI e reduzir a dependência de consultores externos."
     }
   ]
 };
